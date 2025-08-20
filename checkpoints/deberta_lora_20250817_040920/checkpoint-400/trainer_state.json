@@ -1,0 +1,89 @@
+{
+  "best_metric": 0.05159170548561996,
+  "best_model_checkpoint": "checkpoints/deberta_lora_20250817_040920/checkpoint-400",
+  "epoch": 0.6111535523300229,
+  "eval_steps": 200,
+  "global_step": 400,
+  "is_hyper_param_search": false,
+  "is_local_process_zero": true,
+  "is_world_process_zero": true,
+  "log_history": [
+    {
+      "epoch": 0.08,
+      "learning_rate": 7.614213197969542e-05,
+      "loss": 4.3474,
+      "step": 50
+    },
+    {
+      "epoch": 0.15,
+      "learning_rate": 0.00015228426395939084,
+      "loss": 4.3541,
+      "step": 100
+    },
+    {
+      "epoch": 0.23,
+      "learning_rate": 0.00022842639593908626,
+      "loss": 4.3444,
+      "step": 150
+    },
+    {
+      "epoch": 0.31,
+      "learning_rate": 0.00029970712658639764,
+      "loss": 4.3384,
+      "step": 200
+    },
+    {
+      "epoch": 0.31,
+      "eval_accuracy": 0.01529051987767584,
+      "eval_loss": 4.334059238433838,
+      "eval_macro_f1": 0.0003914698715000147,
+      "eval_runtime": 4.1898,
+      "eval_samples_per_second": 312.189,
+      "eval_steps_per_second": 19.571,
+      "eval_weighted_f1": 0.000460904894579528,
+      "step": 200
+    },
+    {
+      "epoch": 0.38,
+      "learning_rate": 0.0002948259030263586,
+      "loss": 4.2917,
+      "step": 250
+    },
+    {
+      "epoch": 0.46,
+      "learning_rate": 0.0002899446794663195,
+      "loss": 4.0126,
+      "step": 300
+    },
+    {
+      "epoch": 0.53,
+      "learning_rate": 0.00028506345590628045,
+      "loss": 3.8823,
+      "step": 350
+    },
+    {
+      "epoch": 0.61,
+      "learning_rate": 0.00028018223234624144,
+      "loss": 3.6087,
+      "step": 400
+    },
+    {
+      "epoch": 0.61,
+      "eval_accuracy": 0.11850152905198777,
+      "eval_loss": 3.3692071437835693,
+      "eval_macro_f1": 0.05159170548561996,
+      "eval_runtime": 4.5328,
+      "eval_samples_per_second": 288.566,
+      "eval_steps_per_second": 18.091,
+      "eval_weighted_f1": 0.054234944397357175,
+      "step": 400
+    }
+  ],
+  "logging_steps": 50,
+  "max_steps": 3270,
+  "num_train_epochs": 5,
+  "save_steps": 200,
+  "total_flos": 101693953944000.0,
+  "trial_name": null,
+  "trial_params": null
+}

@@ -1,0 +1,31 @@
+{
+  "model_info": {
+    "base_model": "microsoft/deberta-v3-base",
+    "max_seq_length": 128,
+    "num_labels": 77,
+    "adapter_path": "adapters/deberta_lora_banking77_final"
+  },
+  "lora_config": {
+    "r": 16,
+    "lora_alpha": 32,
+    "lora_dropout": 0.1,
+    "target_modules": [
+      "query_proj",
+      "value_proj",
+      "key_proj"
+    ]
+  },
+  "results": {
+    "test_accuracy": 0.8587,
+    "test_macro_f1": 0.8556,
+    "test_weighted_f1": 0.858,
+    "baseline_macro_f1": 0.8137540028263899,
+    "improvement": 0.04184599717361015
+  },
+  "recovery_info": {
+    "recovered_from": "checkpoints/deberta_lora_20250817_040920/checkpoint-800",
+    "recovery_timestamp": "2025-08-17T04:09:20",
+    "status": "recovered_from_checkpoint",
+    "note": "Performance metrics from Phase 2 training logs"
+  }
+}

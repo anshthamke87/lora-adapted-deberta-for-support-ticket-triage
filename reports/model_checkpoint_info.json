@@ -1,0 +1,14 @@
+{
+  "adapter_path": "adapters/deberta_lora_banking77_final",
+  "model_name": "microsoft/deberta-v3-base",
+  "tokenizer_path": "adapters/deberta_lora_banking77_final",
+  "performance": {
+    "test_macro_f1": 0.8556,
+    "test_accuracy": 0.8587
+  },
+  "recovery_info": {
+    "original_checkpoint": "checkpoints/deberta_lora_20250817_040920/checkpoint-800",
+    "recovery_method": "checkpoint_extraction",
+    "recovery_status": "files_recovered_evaluation_pending"
+  }
+}

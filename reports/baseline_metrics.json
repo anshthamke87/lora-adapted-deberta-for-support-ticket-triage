@@ -1,0 +1,13 @@
+{
+  "majority_class_accuracy": 0.01757066462948816,
+  "dev_accuracy": 0.8279816513761468,
+  "dev_macro_f1": 0.825493722814526,
+  "test_accuracy": 0.8113063407181055,
+  "test_macro_f1": 0.8137540028263899,
+  "num_classes": 77,
+  "train_samples": 10466,
+  "dev_samples": 1308,
+  "test_samples": 1309,
+  "tfidf_features": 6032,
+  "model_type": "TF-IDF + Logistic Regression"
+}

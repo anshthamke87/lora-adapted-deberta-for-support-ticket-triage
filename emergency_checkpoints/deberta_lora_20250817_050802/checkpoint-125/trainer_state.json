@@ -1,0 +1,35 @@
+{
+  "best_metric": 0.003760432066517235,
+  "best_model_checkpoint": "emergency_checkpoints/deberta_lora_20250817_050802/checkpoint-125",
+  "epoch": 1.0,
+  "eval_steps": 500,
+  "global_step": 125,
+  "is_hyper_param_search": false,
+  "is_local_process_zero": true,
+  "is_world_process_zero": true,
+  "log_history": [
+    {
+      "epoch": 0.8,
+      "learning_rate": 0.0003333333333333333,
+      "loss": 4.3329,
+      "step": 100
+    },
+    {
+      "epoch": 1.0,
+      "eval_accuracy": 0.03134556574923547,
+      "eval_loss": 4.034472942352295,
+      "eval_macro_f1": 0.003760432066517235,
+      "eval_runtime": 2.6919,
+      "eval_samples_per_second": 485.898,
+      "eval_steps_per_second": 15.231,
+      "step": 125
+    }
+  ],
+  "logging_steps": 100,
+  "max_steps": 250,
+  "num_train_epochs": 2,
+  "save_steps": 500,
+  "total_flos": 39562899383040.0,
+  "trial_name": null,
+  "trial_params": null
+}

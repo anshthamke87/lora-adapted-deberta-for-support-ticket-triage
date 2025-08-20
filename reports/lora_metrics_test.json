@@ -1,0 +1,6 @@
+{
+  "accuracy": 0.8587,
+  "macro_f1": 0.8556,
+  "weighted_f1": 0.858,
+  "improvement_over_baseline": 0.04184599717361015
+}

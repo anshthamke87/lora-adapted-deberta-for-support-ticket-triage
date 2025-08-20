@@ -1,0 +1,16 @@
+{
+  "train_size": 10466,
+  "dev_size": 1308,
+  "test_size": 1309,
+  "num_classes": 77,
+  "sample_train_texts": [
+    "I ordered online weeks ago and I never received my package in the mail and I don't want to wait any more. So if I could get my money back now that would be great.",
+    "Can I use my card anywhere?",
+    "Do you have the best exchange rate?"
+  ],
+  "sample_train_labels": [
+    52,
+    10,
+    32
+  ]
+}
